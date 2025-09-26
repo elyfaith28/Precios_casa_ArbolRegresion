@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-df = pd.read_csv("casas_sucias.csv")
+df = pd.read_csv("casa_sucia\casas_sucias.csv")
 print(df.head(20)) #muestra las primeras 5 filas del dataframe
 print(df.info()) #muestra la informacion del dataframe
 print(df.describe()) #muestra las estadisticas de las columnas numericas

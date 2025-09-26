@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import joblib
 
 # 1. Cargar datos y limpieza (igual que en exploracion_limpieza.py)
-df = pd.read_csv("casas_limpias.csv")
+df = pd.read_csv("casa_sucia\casas_limpias.csv")
 
 # 2. Variables predictoras y objetivo
 X = df[['superficie', 'habitaciones', 'antiguedad', 'ubicacion']]
